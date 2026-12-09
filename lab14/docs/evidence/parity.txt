@@ -1,0 +1,7 @@
+PASS by_type
+PASS by_day
+PASS top_users
+PASS by_category
+PASS by_hour
+PASS errors
+PASS search

@@ -1,0 +1,103 @@
+{
+    "rows": 5000000,
+    "queries": [
+        {
+            "name": "Типы",
+            "postgres": 497.800878,
+            "postgres_samples": [
+                383.60997,
+                696.780192,
+                413.012472
+            ],
+            "clickhouse": 22.390910666666667,
+            "clickhouse_samples": [
+                11.751889,
+                9.963871,
+                45.456972
+            ],
+            "verified": true
+        },
+        {
+            "name": "Дни",
+            "postgres": 1278.00288,
+            "postgres_samples": [
+                1337.820585,
+                1320.709228,
+                1175.478827
+            ],
+            "clickhouse": 28.025495333333335,
+            "clickhouse_samples": [
+                30.601807,
+                26.458114,
+                27.016565
+            ],
+            "verified": true
+        },
+        {
+            "name": "Участники",
+            "postgres": 459.72532533333333,
+            "postgres_samples": [
+                411.239737,
+                521.749455,
+                446.186784
+            ],
+            "clickhouse": 8.621276666666667,
+            "clickhouse_samples": [
+                7.78049,
+                8.457906,
+                9.625434
+            ],
+            "verified": true
+        },
+        {
+            "name": "Категории",
+            "postgres": 405.778081,
+            "postgres_samples": [
+                397.882088,
+                413.67684,
+                405.775315
+            ],
+            "clickhouse": 10.472253666666667,
+            "clickhouse_samples": [
+                9.97892,
+                11.406607,
+                10.031234
+            ],
+            "verified": true
+        },
+        {
+            "name": "Часы",
+            "postgres": 1848.6296553333332,
+            "postgres_samples": [
+                1751.097663,
+                2040.315641,
+                1754.475662
+            ],
+            "clickhouse": 35.81297433333333,
+            "clickhouse_samples": [
+                34.957368,
+                39.772213,
+                32.709342
+            ],
+            "verified": true
+        },
+        {
+            "name": "Ошибки за неделю",
+            "postgres": 227.459819,
+            "postgres_samples": [
+                228.284109,
+                228.333483,
+                225.761865
+            ],
+            "clickhouse": 9.162639666666665,
+            "clickhouse_samples": [
+                7.650523,
+                7.152424,
+                12.684972
+            ],
+            "verified": true
+        }
+    ],
+    "postgres_bytes": 1239777280,
+    "clickhouse_bytes": 134688862
+}

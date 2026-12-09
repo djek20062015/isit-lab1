@@ -1,0 +1,4 @@
+ClickHouse отвечает: 25.8.12.129
+SELECT 1 + 1 = 2
+{"engine":"MergeTree","partition_key":"toYYYYMM(occurred_at)","sorting_key":"toDate(occurred_at), type, id"}
+Тестовая вставка: 2 строки, прочитано 2

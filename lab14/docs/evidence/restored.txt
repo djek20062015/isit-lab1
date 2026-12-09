@@ -1,0 +1,6 @@
+Воркер analytics · PID 659 · возвращено в очередь: 0
+db3ffd97-95ab-47a1-8c51-d0e68c2f456c · events_export · попытка 1
+Перенесено в ClickHouse: 1
+db3ffd97-95ab-47a1-8c51-d0e68c2f456c · готово за 0.063 с
+Воркер завершён
+PostgreSQL: 22001, ClickHouse: 22001, max(id): 22001, ожидают: 0

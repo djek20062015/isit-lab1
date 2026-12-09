@@ -1,0 +1,10 @@
+$ login while ClickHouse stopped
+HTTP/1.1 200 OK
+X-Request-Id: 8af92ec9e56367c8
+Воркер analytics · PID 520 · возвращено в очередь: 0
+9969e25a-0b90-4d8c-9033-f3a0325c8c5d · events_export · попытка 1
+Выгрузка отложена: ClickHouse недоступен
+9969e25a-0b90-4d8c-9033-f3a0325c8c5d · готово за 0.001 с
+Воркер завершён
+Pending in PostgreSQL:
+1

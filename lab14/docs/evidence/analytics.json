@@ -1,0 +1,459 @@
+{
+    "errors": [
+        {
+            "day": "2026-11-10",
+            "total": 886,
+            "errors": 22,
+            "percent": 2.48
+        },
+        {
+            "day": "2026-11-11",
+            "total": 906,
+            "errors": 25,
+            "percent": 2.76
+        },
+        {
+            "day": "2026-11-12",
+            "total": 906,
+            "errors": 26,
+            "percent": 2.87
+        },
+        {
+            "day": "2026-11-13",
+            "total": 886,
+            "errors": 25,
+            "percent": 2.82
+        },
+        {
+            "day": "2026-11-14",
+            "total": 276,
+            "errors": 7,
+            "percent": 2.54
+        },
+        {
+            "day": "2026-11-15",
+            "total": 276,
+            "errors": 5,
+            "percent": 1.81
+        },
+        {
+            "day": "2026-11-16",
+            "total": 906,
+            "errors": 26,
+            "percent": 2.87
+        },
+        {
+            "day": "2026-11-17",
+            "total": 891,
+            "errors": 25,
+            "percent": 2.81
+        },
+        {
+            "day": "2026-11-18",
+            "total": 901,
+            "errors": 26,
+            "percent": 2.89
+        },
+        {
+            "day": "2026-11-19",
+            "total": 907,
+            "errors": 23,
+            "percent": 2.54
+        },
+        {
+            "day": "2026-11-20",
+            "total": 892,
+            "errors": 26,
+            "percent": 2.91
+        },
+        {
+            "day": "2026-11-21",
+            "total": 272,
+            "errors": 6,
+            "percent": 2.21
+        },
+        {
+            "day": "2026-11-22",
+            "total": 277,
+            "errors": 8,
+            "percent": 2.89
+        },
+        {
+            "day": "2026-11-23",
+            "total": 907,
+            "errors": 23,
+            "percent": 2.54
+        },
+        {
+            "day": "2026-11-24",
+            "total": 907,
+            "errors": 26,
+            "percent": 2.87
+        },
+        {
+            "day": "2026-11-25",
+            "total": 887,
+            "errors": 25,
+            "percent": 2.82
+        },
+        {
+            "day": "2026-11-26",
+            "total": 907,
+            "errors": 26,
+            "percent": 2.87
+        },
+        {
+            "day": "2026-11-27",
+            "total": 907,
+            "errors": 25,
+            "percent": 2.76
+        },
+        {
+            "day": "2026-11-28",
+            "total": 270,
+            "errors": 5,
+            "percent": 1.85
+        },
+        {
+            "day": "2026-11-29",
+            "total": 269,
+            "errors": 7,
+            "percent": 2.6
+        },
+        {
+            "day": "2026-11-30",
+            "total": 902,
+            "errors": 26,
+            "percent": 2.88
+        },
+        {
+            "day": "2026-12-01",
+            "total": 907,
+            "errors": 25,
+            "percent": 2.76
+        },
+        {
+            "day": "2026-12-02",
+            "total": 892,
+            "errors": 283,
+            "percent": 31.73
+        },
+        {
+            "day": "2026-12-03",
+            "total": 902,
+            "errors": 27,
+            "percent": 2.99
+        },
+        {
+            "day": "2026-12-04",
+            "total": 907,
+            "errors": 25,
+            "percent": 2.76
+        },
+        {
+            "day": "2026-12-05",
+            "total": 278,
+            "errors": 7,
+            "percent": 2.52
+        },
+        {
+            "day": "2026-12-06",
+            "total": 276,
+            "errors": 4,
+            "percent": 1.45
+        },
+        {
+            "day": "2026-12-07",
+            "total": 887,
+            "errors": 25,
+            "percent": 2.82
+        },
+        {
+            "day": "2026-12-08",
+            "total": 907,
+            "errors": 25,
+            "percent": 2.76
+        },
+        {
+            "day": "2026-12-09",
+            "total": 906,
+            "errors": 27,
+            "percent": 2.98
+        }
+    ],
+    "by_type": [
+        {
+            "type": "event_updated",
+            "total": 8600
+        },
+        {
+            "type": "login",
+            "total": 3070
+        },
+        {
+            "type": "event_created",
+            "total": 2200
+        },
+        {
+            "type": "search",
+            "total": 2000
+        },
+        {
+            "type": "login_failed",
+            "total": 1538
+        },
+        {
+            "type": "logout",
+            "total": 1531
+        },
+        {
+            "type": "event_deleted",
+            "total": 1000
+        },
+        {
+            "type": "server_error",
+            "total": 861
+        },
+        {
+            "type": "venue_updated",
+            "total": 800
+        },
+        {
+            "type": "report_requested",
+            "total": 400
+        }
+    ],
+    "by_day": [
+        {
+            "day": "2026-11-26",
+            "total": 907
+        },
+        {
+            "day": "2026-11-27",
+            "total": 907
+        },
+        {
+            "day": "2026-11-28",
+            "total": 270
+        },
+        {
+            "day": "2026-11-29",
+            "total": 269
+        },
+        {
+            "day": "2026-11-30",
+            "total": 902
+        },
+        {
+            "day": "2026-12-01",
+            "total": 907
+        },
+        {
+            "day": "2026-12-02",
+            "total": 892
+        },
+        {
+            "day": "2026-12-03",
+            "total": 902
+        },
+        {
+            "day": "2026-12-04",
+            "total": 907
+        },
+        {
+            "day": "2026-12-05",
+            "total": 278
+        },
+        {
+            "day": "2026-12-06",
+            "total": 276
+        },
+        {
+            "day": "2026-12-07",
+            "total": 887
+        },
+        {
+            "day": "2026-12-08",
+            "total": 907
+        },
+        {
+            "day": "2026-12-09",
+            "total": 906
+        }
+    ],
+    "top_users": [
+        {
+            "name": "Игорь Смирнов",
+            "role": "editor",
+            "actions": 13086
+        },
+        {
+            "name": "Анна Петрова",
+            "role": "manager",
+            "actions": 6673
+        },
+        {
+            "name": "Мария Волкова",
+            "role": "viewer",
+            "actions": 1467
+        }
+    ],
+    "by_category": [
+        {
+            "category": "data",
+            "total": 2994,
+            "percent": 59.13
+        },
+        {
+            "category": "auth",
+            "total": 1461,
+            "percent": 28.86
+        },
+        {
+            "category": "search",
+            "total": 468,
+            "percent": 9.24
+        },
+        {
+            "category": "system",
+            "total": 140,
+            "percent": 2.77
+        }
+    ],
+    "by_hour": [
+        {
+            "hour": 16,
+            "total": 1838
+        },
+        {
+            "hour": 17,
+            "total": 1838
+        },
+        {
+            "hour": 15,
+            "total": 1837
+        },
+        {
+            "hour": 11,
+            "total": 1835
+        },
+        {
+            "hour": 10,
+            "total": 1834
+        },
+        {
+            "hour": 12,
+            "total": 1834
+        },
+        {
+            "hour": 9,
+            "total": 1832
+        },
+        {
+            "hour": 13,
+            "total": 1830
+        },
+        {
+            "hour": 14,
+            "total": 1827
+        },
+        {
+            "hour": 20,
+            "total": 542
+        },
+        {
+            "hour": 19,
+            "total": 502
+        },
+        {
+            "hour": 18,
+            "total": 501
+        },
+        {
+            "hour": 7,
+            "total": 333
+        },
+        {
+            "hour": 0,
+            "total": 332
+        },
+        {
+            "hour": 1,
+            "total": 332
+        },
+        {
+            "hour": 2,
+            "total": 332
+        },
+        {
+            "hour": 3,
+            "total": 332
+        },
+        {
+            "hour": 4,
+            "total": 332
+        },
+        {
+            "hour": 5,
+            "total": 332
+        },
+        {
+            "hour": 6,
+            "total": 332
+        },
+        {
+            "hour": 8,
+            "total": 332
+        },
+        {
+            "hour": 23,
+            "total": 321
+        },
+        {
+            "hour": 21,
+            "total": 320
+        },
+        {
+            "hour": 22,
+            "total": 320
+        }
+    ],
+    "search": [
+        {
+            "query": "Технопарк",
+            "total": 334,
+            "no_results": 0,
+            "avg_ms": 67.25
+        },
+        {
+            "query": "дизайн",
+            "total": 334,
+            "no_results": 0,
+            "avg_ms": 68.25
+        },
+        {
+            "query": "архив 2030",
+            "total": 333,
+            "no_results": 333,
+            "avg_ms": 70.18
+        },
+        {
+            "query": "мастер-класс",
+            "total": 333,
+            "no_results": 0,
+            "avg_ms": 69.18
+        },
+        {
+            "query": "музыкальные вечера",
+            "total": 333,
+            "no_results": 333,
+            "avg_ms": 71.18
+        },
+        {
+            "query": "технологии",
+            "total": 333,
+            "no_results": 0,
+            "avg_ms": 66.41
+        }
+    ]
+}
