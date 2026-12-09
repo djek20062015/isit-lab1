@@ -1,0 +1,43 @@
+{
+  "eventmanager_events_v20261209202823_1fa20dd9" : {
+    "mappings" : {
+      "dynamic" : "strict",
+      "properties" : {
+        "category_id" : {
+          "type" : "integer"
+        },
+        "category_title" : {
+          "type" : "text",
+          "analyzer" : "russian"
+        },
+        "description" : {
+          "type" : "text",
+          "analyzer" : "russian"
+        },
+        "ends_at" : {
+          "type" : "date"
+        },
+        "id" : {
+          "type" : "integer"
+        },
+        "starts_at" : {
+          "type" : "date"
+        },
+        "status" : {
+          "type" : "keyword"
+        },
+        "title" : {
+          "type" : "text",
+          "analyzer" : "russian"
+        },
+        "venue_id" : {
+          "type" : "integer"
+        },
+        "venue_title" : {
+          "type" : "text",
+          "analyzer" : "russian"
+        }
+      }
+    }
+  }
+}

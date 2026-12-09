@@ -1,0 +1,7 @@
+$ GET /api/search?q=Форум
+HTTP/1.1 200 OK
+X-Search-Engine: opensearch
+$ stop OpenSearch
+HTTP/1.1 200 OK
+X-Search-Engine: postgres
+engine: postgres total: 1

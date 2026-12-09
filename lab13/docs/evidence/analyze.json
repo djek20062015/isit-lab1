@@ -1,0 +1,25 @@
+{
+  "tokens" : [
+    {
+      "token" : "форм",
+      "start_offset" : 0,
+      "end_offset" : 5,
+      "type" : "<ALPHANUM>",
+      "position" : 0
+    },
+    {
+      "token" : "форм",
+      "start_offset" : 6,
+      "end_offset" : 11,
+      "type" : "<ALPHANUM>",
+      "position" : 1
+    },
+    {
+      "token" : "форм",
+      "start_offset" : 12,
+      "end_offset" : 18,
+      "type" : "<ALPHANUM>",
+      "position" : 2
+    }
+  ]
+}
