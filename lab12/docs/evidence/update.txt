@@ -1,0 +1,2 @@
+Всего: 1
+{"id":8,"occurred_at":"2026-12-09 18:50:14.667077+00","type":"event_updated","category":"data","user_id":1,"entity_type":"event","entity_id":8,"description":"Объект event №8: updated","details":{"name":"Аудит мероприятия","status":["planned","active"],"changed":["status"],"venue_id":1,"category_id":1},"ip":"127.0.0.1","request_id":"39e94c5f7a735be5","user_name":"Анна Петрова"}

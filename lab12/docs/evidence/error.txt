@@ -1,0 +1,2 @@
+Всего: 1
+{"id":16,"occurred_at":"2026-12-09 18:50:14.893756+00","type":"server_error","category":"system","user_id":1,"entity_type":null,"entity_id":null,"description":"Ошибка обработки запроса","details":{"file":"index.php","line":39,"path":"/api/debug/error","method":"GET","status":500,"exception":"RuntimeException"},"ip":"127.0.0.1","request_id":"dc92cb6f159e2127","user_name":"Анна Петрова"}

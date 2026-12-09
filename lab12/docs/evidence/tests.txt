@@ -1,0 +1,79 @@
+PASS Вход руководителя
+PASS Уникальные номера запросов
+PASS Корреляция login
+PASS Имя и роль автора
+PASS Неверный пароль
+PASS Корреляция login_failed
+PASS Причина и известный автор
+PASS Пароль не записан
+PASS Неизвестный email
+PASS Корреляция login_failed
+PASS Неизвестный автор NULL
+PASS Выход
+PASS Корреляция logout
+PASS Автор выхода сохранён
+PASS Токен отозван
+PASS Журнал только руководителю
+PASS Журнал требует авторизацию
+PASS POST event
+PASS Корреляция event_created
+PASS ID объекта event
+PASS PATCH event
+PASS Корреляция event_updated
+PASS Изменённые поля event
+PASS DELETE event
+PASS Корреляция event_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS POST venue
+PASS Корреляция venue_created
+PASS ID объекта venue
+PASS PATCH venue
+PASS Корреляция venue_updated
+PASS Изменённые поля venue
+PASS DELETE venue
+PASS Корреляция venue_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS POST category
+PASS Корреляция category_created
+PASS ID объекта category
+PASS PATCH category
+PASS Корреляция category_updated
+PASS Изменённые поля category
+PASS DELETE category
+PASS Корреляция category_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS 422 на неверные данные
+PASS 422 не создаёт запись
+PASS Учебная ошибка
+PASS Корреляция server_error
+PASS Данные ошибки
+PASS Экспорт
+PASS Корреляция report_requested
+PASS CSV
+PASS Корреляция report_downloaded
+PASS Вложенные секреты очищены
+PASS Совместимый фильтр
+PASS Фильтры и LEFT JOIN
+PASS Пагинация без пересечений
+PASS Общее количество совпало
+PASS Сортировка обратная
+PASS Невалидный фильтр {"type":"login' OR 1=1"}
+PASS Невалидный фильтр {"user_id":"x"}
+PASS Невалидный фильтр {"from":"2026-02-30"}
+PASS Невалидный фильтр {"from":"2026-02-02","to":"2026-02-01"}
+PASS Невалидный фильтр {"sort":"id"}
+PASS Невалидный фильтр {"limit":"0"}
+PASS Невалидный фильтр {"offset":"-1"}
+PASS Невалидный фильтр {"request_id":"x"}
+PASS Невалидный фильтр {"type":["login"]}
+PASS Сумма типов
+PASS Сумма категорий
+PASS Доли категорий
+PASS Последние 14 дней
+PASS Свой запрос по часам
+PASS Отказ журнала не ломает PATCH
+
+Итого: 77 PASS, 0 FAIL

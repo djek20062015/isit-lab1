@@ -1,0 +1,30 @@
+name: eventmanager-lab12
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: eventapp12
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "127.0.0.1:${DB_PORT:-5434}:5432"
+    volumes:
+      - eventapp12_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d eventapp12"]
+      interval: 3s
+      retries: 15
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6381}:6379"
+    volumes:
+      - eventapp12_redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "PING"]
+      interval: 2s
+      retries: 15
+volumes:
+  eventapp12_data:
+  eventapp12_redis:

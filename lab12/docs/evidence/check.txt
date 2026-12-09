@@ -1,0 +1,3 @@
+X-Request-Id: 997b9de83088f912
+{"email": "demo@example.com", "nested": {"safe": 42}}
+Журнал работает

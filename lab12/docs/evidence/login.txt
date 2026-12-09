@@ -1,0 +1,5 @@
+Всего: 4
+{"id":19,"occurred_at":"2026-12-09 18:50:14.943004+00","type":"login","category":"auth","user_id":null,"entity_type":null,"entity_id":null,"description":"Проверка","details":{"nested":{"safe":{"value":1}}},"ip":null,"request_id":"8e9361a333df0808","user_name":null}
+{"id":3,"occurred_at":"2026-12-09 18:50:14.312761+00","type":"login","category":"auth","user_id":3,"entity_type":null,"entity_id":null,"description":"Успешный вход","details":{"role":"viewer","email":"maria@example.com"},"ip":"127.0.0.1","request_id":"05a4178b3794784a","user_name":"Мария Волкова"}
+{"id":2,"occurred_at":"2026-12-09 18:50:14.038251+00","type":"login","category":"auth","user_id":2,"entity_type":null,"entity_id":null,"description":"Успешный вход","details":{"role":"editor","email":"igor@example.com"},"ip":"127.0.0.1","request_id":"e0f64de428ef0ae1","user_name":"Игорь Смирнов"}
+{"id":1,"occurred_at":"2026-12-09 18:50:13.775496+00","type":"login","category":"auth","user_id":1,"entity_type":null,"entity_id":null,"description":"Успешный вход","details":{"role":"manager","email":"anna@example.com"},"ip":"127.0.0.1","request_id":"be8fd16fd023fb7d","user_name":"Анна Петрова"}
