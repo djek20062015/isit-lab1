@@ -1,0 +1,19 @@
+PASS AnthropicClient текст и токены
+PASS AnthropicClient 400
+PASS AnthropicClient 401
+PASS AnthropicClient 429
+PASS AnthropicClient 500
+PASS AnthropicClient malformed
+PASS AnthropicClient missing
+PASS AnthropicClient slow
+PASS AnthropicClient повтор до третьей попытки
+PASS OpenAiClient текст и токены
+PASS OpenAiClient 400
+PASS OpenAiClient 401
+PASS OpenAiClient 429
+PASS OpenAiClient 500
+PASS OpenAiClient malformed
+PASS OpenAiClient missing
+PASS OpenAiClient slow
+PASS OpenAiClient повтор до третьей попытки
+Итого: 18 успешно, 0 ошибок
