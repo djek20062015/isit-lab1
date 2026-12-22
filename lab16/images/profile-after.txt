@@ -1,0 +1,40 @@
+Мероприятий: 500007. Каждый сценарий: 2 прогрева, 15 измерений.
+| Сценарий | Среднее, мс | p95, мс | Макс., мс | SQL | Байт |
+|---|---:|---:|---:|---:|---:|
+| Кто я | 16.760 | 37.077 | 37.077 | 1 | 85 |
+| ILIKE по редкому названию | 42.096 | 72.153 | 72.153 | 5 | 394 |
+| Ближайшие мероприятия | 22.130 | 37.869 | 37.869 | 2 | 6116 |
+| Мероприятия площадки, первая страница | 124.726 | 209.096 | 209.096 | 5 | 6201 |
+
+редкое название
+Bitmap Heap Scan on events  (cost=85.36..275.22 rows=50 width=4) (actual time=1.281..1.282 rows=1 loops=1)
+  Recheck Cond: ((title)::text ~~* '%№499983%'::text)
+  Heap Blocks: exact=1
+  Buffers: shared hit=49
+  ->  Bitmap Index Scan on idx16_events_title_trgm  (cost=0.00..85.35 rows=50 width=0) (actual time=1.261..1.261 rows=1 loops=1)
+        Index Cond: ((title)::text ~~* '%№499983%'::text)
+        Buffers: shared hit=48
+Planning:
+  Buffers: shared hit=16
+Planning Time: 1.461 ms
+Execution Time: 1.374 ms
+
+расписание
+Limit  (cost=0.42..1.93 rows=20 width=121) (actual time=0.012..0.015 rows=20 loops=1)
+  Buffers: shared hit=4
+  ->  Index Scan using idx16_events_start on events  (cost=0.42..37682.03 rows=500007 width=121) (actual time=0.011..0.013 rows=20 loops=1)
+        Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=50
+Planning Time: 0.145 ms
+Execution Time: 0.029 ms
+
+первая страница площадки
+Limit  (cost=0.42..6.83 rows=20 width=121) (actual time=0.017..0.027 rows=20 loops=1)
+  Buffers: shared hit=5
+  ->  Index Scan using idx16_events_start on events  (cost=0.42..38932.04 rows=121485 width=121) (actual time=0.016..0.025 rows=20 loops=1)
+        Filter: (venue_id = 1)
+        Rows Removed by Filter: 61
+        Buffers: shared hit=5
+Planning Time: 0.891 ms
+Execution Time: 0.041 ms

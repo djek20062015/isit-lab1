@@ -1,0 +1,64 @@
+Мероприятий: 500007. Каждый сценарий: 2 прогрева, 15 измерений.
+| Сценарий | Среднее, мс | p95, мс | Макс., мс | SQL | Байт |
+|---|---:|---:|---:|---:|---:|
+| Кто я | 29.112 | 77.230 | 77.230 | 2 | 85 |
+| ILIKE по редкому названию | 816.905 | 1051.522 | 1051.522 | 6 | 394 |
+| Ближайшие мероприятия | 106.586 | 141.673 | 141.673 | 3 | 6116 |
+| Мероприятия площадки, первая страница | 219.677 | 420.459 | 420.459 | 6 | 6201 |
+
+редкое название
+Gather  (cost=1000.00..13330.20 rows=50 width=4) (actual time=380.460..393.048 rows=1 loops=1)
+  Workers Planned: 2
+  Workers Launched: 2
+  Buffers: shared hit=9721
+  ->  Parallel Seq Scan on events  (cost=0.00..12325.20 rows=21 width=4) (actual time=374.487..374.488 rows=0 loops=3)
+        Filter: ((title)::text ~~* '%№499983%'::text)
+        Rows Removed by Filter: 166669
+        Buffers: shared hit=9721
+Planning:
+  Buffers: shared hit=3
+Planning Time: 0.321 ms
+Execution Time: 393.095 ms
+
+расписание
+Limit  (cost=18348.13..18350.47 rows=20 width=121) (actual time=88.455..102.267 rows=20 loops=1)
+  Buffers: shared hit=9809
+  ->  Gather Merge  (cost=18348.13..66963.26 rows=416672 width=121) (actual time=88.453..102.262 rows=20 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=9809
+        ->  Sort  (cost=17348.11..17868.95 rows=208336 width=121) (actual time=80.504..80.507 rows=20 loops=3)
+              Sort Key: starts_at, id DESC
+              Sort Method: top-N heapsort  Memory: 31kB
+              Buffers: shared hit=9809
+              Worker 0:  Sort Method: top-N heapsort  Memory: 30kB
+              Worker 1:  Sort Method: top-N heapsort  Memory: 30kB
+              ->  Parallel Seq Scan on events  (cost=0.00..11804.36 rows=208336 width=121) (actual time=0.010..38.378 rows=166669 loops=3)
+                    Buffers: shared hit=9721
+Planning:
+  Buffers: shared hit=53
+Planning Time: 0.282 ms
+Execution Time: 102.328 ms
+
+первая страница площадки
+Limit  (cost=14030.64..14032.98 rows=20 width=121) (actual time=57.797..67.490 rows=20 loops=1)
+  Buffers: shared hit=9851
+  ->  Gather Merge  (cost=14030.64..25842.57 rows=101238 width=121) (actual time=57.795..67.484 rows=20 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=9851
+        ->  Sort  (cost=13030.62..13157.17 rows=50619 width=121) (actual time=49.092..49.095 rows=20 loops=3)
+              Sort Key: starts_at, id DESC
+              Sort Method: top-N heapsort  Memory: 30kB
+              Buffers: shared hit=9851
+              Worker 0:  Sort Method: top-N heapsort  Memory: 30kB
+              Worker 1:  Sort Method: top-N heapsort  Memory: 30kB
+              ->  Parallel Bitmap Heap Scan on events  (cost=1329.93..11683.67 rows=50619 width=121) (actual time=4.619..35.622 rows=41667 loops=3)
+                    Recheck Cond: (venue_id = 1)
+                    Heap Blocks: exact=4450
+                    Buffers: shared hit=9821
+                    ->  Bitmap Index Scan on idx_events_venue  (cost=0.00..1299.56 rows=121485 width=0) (actual time=9.920..9.921 rows=125002 loops=1)
+                          Index Cond: (venue_id = 1)
+                          Buffers: shared hit=100
+Planning Time: 0.093 ms
+Execution Time: 67.525 ms

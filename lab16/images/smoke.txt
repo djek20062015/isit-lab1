@@ -1,0 +1,15 @@
+✔ PostgreSQL · 17.12 (Debian 17.12-0+deb13u1)
+✔ Redis · PING
+✔ REST API и вход · 401 без токена, 200 после входа
+✔ Кеш · повторный запрос HIT
+Воркер reports · PID 175 · возвращено в очередь: 0
+d198ed14-d6db-4d7a-a9a9-5893d0b5ddf1 · report · попытка 1
+d198ed14-d6db-4d7a-a9a9-5893d0b5ddf1 · готово за 0.017 с
+Воркер завершён
+✔ Очередь и воркер · queued → done
+✔ Журнал · request_id совпал
+— OpenSearch · Отключён настройкой SEARCH_ENABLED
+— ClickHouse · Отключён настройкой CLICKHOUSE_ENABLED
+— Grafana · Проверьте профиль analytics.
+✔ AI · mock
+Ошибок: 0

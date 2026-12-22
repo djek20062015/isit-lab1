@@ -1,0 +1,381 @@
+
+=== cache-tests.php ===
+Выполнен sql/schema.sql
+Выполнен sql/seed.sql
+Выполнен sql/optimization.sql
+База данных инициализирована, кеш очищен
+PASS Нет токена
+PASS Неверный пароль
+PASS Вход руководителя
+PASS Токен 64 символа
+PASS Нет password_hash при входе
+PASS Кто я
+PASS Список events
+PASS Список events — массив
+PASS Список venues
+PASS Список venues — массив
+PASS Список categories
+PASS Список categories — массив
+PASS Отсутствующая запись
+PASS Недопустимый метод
+PASS Невалидный JSON
+PASS Ошибка полей
+PASS Вход редактора
+PASS Редактор не удаляет
+PASS Редактор не создаёт площадки
+PASS Наблюдатель не создаёт мероприятия
+PASS Создание мероприятия
+PASS Заголовок Location
+PASS Чтение созданного
+PASS Изменение PATCH
+PASS Изменение PUT
+PASS Фильтр статуса
+PASS Поиск
+PASS Удаление мероприятия
+PASS Повторное удаление
+PASS Создание площадки
+PASS Изменение площадки
+PASS Удаление площадки
+PASS Создание категории
+PASS Изменение категории
+PASS Удаление категории
+PASS Защита связанной площадки
+PASS Redis доступен тестам
+PASS Очистка кеша приложения
+PASS /api/reports/summary: 200 и MISS
+PASS /api/reports/summary: HIT и идентичные данные
+PASS /api/events?status=planned: 200 и MISS
+PASS /api/events?status=planned: HIT и идентичные данные
+PASS /api/events/1: 200 и MISS
+PASS /api/events/1: HIT и идентичные данные
+PASS /api/venues: 200 и MISS
+PASS /api/venues: HIT и идентичные данные
+PASS /api/categories: 200 и MISS
+PASS /api/categories: HIT и идентичные данные
+PASS TTL отчёта в диапазоне 1–138 с
+PASS Фильтры дают отдельные ключи и разные данные
+PASS Принудительный BYPASS возвращает те же данные
+PASS POST для проверки кеша
+PASS POST инвалидирует список
+PASS POST инвалидирует отчёт
+PASS PATCH для проверки кеша
+PASS PATCH инвалидирует карточку
+PASS PATCH инвалидирует список
+PASS DELETE для проверки кеша
+PASS Удалённая карточка недоступна
+PASS DELETE инвалидирует отчёт
+PASS PATCH площадки
+PASS PATCH площадки инвалидирует справочник и отчёт
+PASS PATCH категории
+PASS PATCH категории инвалидирует только её справочник
+PASS Выход
+PASS Токен отозван
+PASS Ответ без password_hash
+
+Итого: 67 PASS, 0 FAIL
+
+=== queue-tests.php ===
+Выполнен sql/schema.sql
+Выполнен sql/seed.sql
+Выполнен sql/optimization.sql
+База данных инициализирована, кеш очищен
+PASS Обе очереди пусты после сброса
+PASS Уведомления требуют входа
+PASS Отчёт требует входа
+PASS Редактура без смены статуса не создаёт задачу
+PASS Редактура оставляет очередь пустой
+PASS Статус меняется сразу
+PASS Ответ содержит UUID задачи
+PASS Задача ожидает при выключенном воркере
+PASS В JSON очереди тот же ID
+PASS Уведомления ждут воркера
+Воркер default · PID 264 · возвращено в очередь: 0
+e83d5fd9-c7cd-4843-b06d-ebaf0441c0d1 · notification · попытка 1
+e83d5fd9-c7cd-4843-b06d-ebaf0441c0d1 · готово за 0.004 с
+Воркер завершён
+PASS Руководитель получил уведомление
+PASS Уведомление содержит название и новый статус
+PASS Редактор не получатель
+PASS Подтверждение удаляет резерв
+Воркер default · PID 268 · возвращено в очередь: 0
+e83d5fd9-c7cd-4843-b06d-ebaf0441c0d1 · notification · попытка 1
+e83d5fd9-c7cd-4843-b06d-ebaf0441c0d1 · готово за 0.005 с
+Воркер завершён
+PASS Повтор уведомления не даёт дубля
+PASS Sync обрабатывает уведомление до ответа
+PASS Смена статуса руководителем
+Воркер default · PID 274 · возвращено в очередь: 0
+386ca668-6c45-49dd-b21a-b5fe6d106701 · notification · попытка 1
+386ca668-6c45-49dd-b21a-b5fe6d106701 · готово за 0.003 с
+Воркер завершён
+PASS Руководитель не уведомляется о своём изменении
+PASS Асинхронный экспорт отвечает 202
+PASS Location указывает на заявку
+PASS Экспорт направляется в отдельную очередь
+PASS Заявка в статусе queued
+PASS Скачивание до готовности
+PASS Чужая заявка закрыта
+PASS Руководитель видит заявку
+PASS Неизвестная заявка
+Воркер reports · PID 283 · возвращено в очередь: 0
+319e750e-cf5b-4d45-947d-f2f62674a746 · report · попытка 1
+319e750e-cf5b-4d45-947d-f2f62674a746 · готово за 0.039 с
+Воркер завершён
+PASS Отчёт done и содержит семь строк
+PASS Скачивание отчёта
+PASS CSV имеет BOM, заголовок и семь записей
+PASS Чужой CSV закрыт
+Воркер reports · PID 288 · возвращено в очередь: 0
+319e750e-cf5b-4d45-947d-f2f62674a746 · report · попытка 1
+319e750e-cf5b-4d45-947d-f2f62674a746 · готово за 0.004 с
+Воркер завершён
+PASS Повтор не меняет опубликованный CSV
+Воркер default · PID 292 · возвращено в очередь: 0
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · demo · попытка 1
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · Демонстрационная ошибка · повтор через 2 с
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · demo · попытка 1
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · Демонстрационная ошибка · повтор через 2 с
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · demo · попытка 2
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · Демонстрационная ошибка · повтор через 4 с
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · demo · попытка 2
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · Демонстрационная ошибка · повтор через 4 с
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · demo · попытка 3
+0c9597ef-65c6-4288-8b71-52feccdea0d1 · Демонстрационная ошибка · мёртвая очередь
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · demo · попытка 3
+23b64bd6-c45f-4f7b-bf7c-58ab471dca92 · готово за 0.000 с
+Воркер завершён
+PASS После трёх попыток постоянный сбой в dead
+PASS Временный сбой преодолён и отложенных задач нет
+PASS Неподтверждённая задача остаётся в working
+Воркер default · PID 294 · возвращено в очередь: 1
+7c6f4551-0f70-4a86-8ee8-27ff4b016633 · demo · попытка 1
+7c6f4551-0f70-4a86-8ee8-27ff4b016633 · готово за 0.002 с
+Воркер завершён
+PASS Новый воркер восстанавливает и подтверждает задачу
+
+Итого: 35 PASS, 0 FAIL
+
+=== audit-tests.php ===
+Выполнен sql/schema.sql
+Выполнен sql/seed.sql
+Выполнен sql/optimization.sql
+База данных инициализирована, кеш очищен
+PASS Вход руководителя
+PASS Уникальные номера запросов
+PASS Корреляция login
+PASS Имя и роль автора
+PASS Неверный пароль
+PASS Корреляция login_failed
+PASS Причина и известный автор
+PASS Пароль не записан
+PASS Неизвестный email
+PASS Корреляция login_failed
+PASS Неизвестный автор NULL
+PASS Выход
+PASS Корреляция logout
+PASS Автор выхода сохранён
+PASS Токен отозван
+PASS Журнал только руководителю
+PASS Журнал требует авторизацию
+PASS POST event
+PASS Корреляция event_created
+PASS ID объекта event
+PASS PATCH event
+PASS Корреляция event_updated
+PASS Изменённые поля event
+PASS DELETE event
+PASS Корреляция event_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS POST venue
+PASS Корреляция venue_created
+PASS ID объекта venue
+PASS PATCH venue
+PASS Корреляция venue_updated
+PASS Изменённые поля venue
+PASS DELETE venue
+PASS Корреляция venue_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS POST category
+PASS Корреляция category_created
+PASS ID объекта category
+PASS PATCH category
+PASS Корреляция category_updated
+PASS Изменённые поля category
+PASS DELETE category
+PASS Корреляция category_deleted
+PASS Повтор DELETE
+PASS 404 не создаёт запись
+PASS 422 на неверные данные
+PASS 422 не создаёт запись
+PASS Учебная ошибка
+PASS Корреляция server_error
+PASS Данные ошибки
+PASS Экспорт
+PASS Корреляция report_requested
+PASS CSV
+PASS Корреляция report_downloaded
+PASS Вложенные секреты очищены
+PASS Совместимый фильтр
+PASS Фильтры и LEFT JOIN
+PASS Пагинация без пересечений
+PASS Общее количество совпало
+PASS Сортировка обратная
+PASS Невалидный фильтр {"type":"login' OR 1=1"}
+PASS Невалидный фильтр {"user_id":"x"}
+PASS Невалидный фильтр {"from":"2026-02-30"}
+PASS Невалидный фильтр {"from":"2026-02-02","to":"2026-02-01"}
+PASS Невалидный фильтр {"sort":"id"}
+PASS Невалидный фильтр {"limit":"0"}
+PASS Невалидный фильтр {"offset":"-1"}
+PASS Невалидный фильтр {"request_id":"x"}
+PASS Невалидный фильтр {"type":["login"]}
+PASS Сумма типов
+PASS Сумма категорий
+PASS Доли категорий
+PASS Последние 14 дней
+PASS Свой запрос по часам
+PASS Отказ журнала не ломает PATCH
+
+Итого: 77 PASS, 0 FAIL
+
+=== api-tests.php ===
+Выполнен sql/schema.sql
+Выполнен sql/seed.sql
+Выполнен sql/optimization.sql
+База данных инициализирована, кеш очищен
+PASS AI требует авторизацию
+PASS Резюме мероприятия
+PASS Резюме содержит название
+PASS X-AI-Cache: MISS
+PASS X-AI-Cache: HIT, текст совпадает
+PASS Подробная инструкция имеет свой кеш
+PASS Приоритет и теги строго проверены
+PASS Классификация сохраняет мероприятие без изменений
+PASS Описание по названию
+PASS Некорректное название
+PASS Помощник возвращает найденное мероприятие
+PASS Повтор вопроса берётся из кеша
+PASS Контакты и секреты скрыты, граница данных сохранена
+PASS Изменение описания обновляет резюме
+PASS Невалидная классификация
+PASS Фоновый запрос возвращает 202 и Location
+PASS До воркера queued
+PASS Чужому участнику недоступен результат
+Воркер ai · PID 381 · возвращено в очередь: 0
+8ab675fa-531f-400b-82fa-e1f5e49fda66 · ai_summary · попытка 1
+8ab675fa-531f-400b-82fa-e1f5e49fda66 · готово за 0.024 с
+Воркер завершён
+PASS После воркера done и текст
+PASS Сбой модели преобразуется в 502
+Воркер ai · PID 387 · возвращено в очередь: 0
+022207c9-8c0c-4c2d-b0cc-58257b29936b · ai_summary · попытка 1
+022207c9-8c0c-4c2d-b0cc-58257b29936b · готово за 0.045 с
+Воркер завершён
+PASS У фоновой ошибки итоговый статус failed
+PASS Два запроса разрешены
+PASS Третий получает 429 и Retry-After
+PASS AI-журнал: cached, метрики, текст отсутствует
+PASS В клиенте есть кнопка и помощник
+Итого: 25 успешно, 0 ошибок
+
+=== e2e-tests.php ===
+Выполнен sql/schema.sql
+Выполнен sql/seed.sql
+Выполнен sql/optimization.sql
+База данных инициализирована, кеш очищен
+PASS Неавторизованный доступ ограничен
+PASS Игорь создал мероприятие
+PASS Смена статуса немедленна и вернула ID задачи
+PASS Уведомление ждёт воркера
+Воркер default · PID 403 · возвращено в очередь: 0
+60a6a0f4-bfcd-4437-ada7-70beee72cd39 · notification · попытка 1
+60a6a0f4-bfcd-4437-ada7-70beee72cd39 · готово за 0.008 с
+Воркер завершён
+PASS Руководитель получил уведомление
+PASS Аудит связывает запрос и мероприятие
+PASS В аудите виден автор и переход
+PASS Поиск нашёл созданное мероприятие
+PASS AI строит резюме нового мероприятия
+PASS CSV поставлен в очередь
+Воркер reports · PID 410 · возвращено в очередь: 0
+81ddf700-1308-4390-872e-0ad31eec61ac · report · попытка 1
+81ddf700-1308-4390-872e-0ad31eec61ac · готово за 0.017 с
+Воркер завершён
+PASS Готовый CSV содержит мероприятие
+PASS Страницы площадки различаются и имеют одинаковый total
+PASS Кто я выполняет один SQL-запрос
+База уже создана. Данные сохранены.
+PASS Повторная инициализация сохраняет мероприятие
+PASS Без Redis вход работает
+PASS Без Redis кеш BYPASS
+PASS Без Redis статус меняется без X-Job-Id
+PASS Отложенная задача записана в PostgreSQL
+PASS Без Redis заказ CSV возвращает 503
+PASS При отказе OpenSearch работает PostgreSQL
+Воркер default · PID 426 · возвращено в очередь: 0
+77c6a4e5-0a7b-4e25-8726-666de3a6703d · notification · попытка 1
+77c6a4e5-0a7b-4e25-8726-666de3a6703d · готово за 0.005 с
+Воркер завершён
+PASS После восстановления Redis воркер доставил отложенное уведомление
+Воркер analytics · PID 429 · возвращено в очередь: 0
+0c0c1fd2-4293-4939-a446-1ed661921472 · events_export · попытка 1
+0c0c1fd2-4293-4939-a446-1ed661921472 · готово за 0.006 с
+Воркер завершён
+PASS Сбой ClickHouse сохраняет журнал и отложенные записи
+PASS Без PostgreSQL сервер возвращает 503
+Сквозные проверки: 23 успешно, 0 ошибок
+PASS AnthropicClient текст и токены
+PASS AnthropicClient 400
+PASS AnthropicClient 401
+PASS AnthropicClient 429
+PASS AnthropicClient 500
+PASS AnthropicClient malformed
+PASS AnthropicClient missing
+PASS AnthropicClient slow
+PASS AnthropicClient повтор до третьей попытки
+PASS OpenAiClient текст и токены
+PASS OpenAiClient 400
+PASS OpenAiClient 401
+PASS OpenAiClient 429
+PASS OpenAiClient 500
+PASS OpenAiClient malformed
+PASS OpenAiClient missing
+PASS OpenAiClient slow
+PASS OpenAiClient повтор до третьей попытки
+Итого: 18 успешно, 0 ошибок
+PASS README.md существует
+PASS README.md заполнен
+PASS README.md — ## Цель
+PASS README.md — ## Запуск с чистого клона
+PASS README.md — ## Проверки
+PASS README.md — ## Оптимизация
+PASS README.md — ## Демонстрация
+PASS README.md — ## Чек-лист
+PASS README.md — ## Заключение
+PASS architecture.md существует
+PASS architecture.md заполнен
+PASS architecture.md — ## Компоненты
+PASS architecture.md — ## Путь запроса
+PASS architecture.md — ../images/architecture.png
+PASS testing.md существует
+PASS testing.md заполнен
+PASS testing.md — ## Результаты
+PASS testing.md — run-all.php
+PASS Матрица включает не менее 12 сценариев
+PASS changes.md существует
+PASS changes.md заполнен
+PASS changes.md — ## Замеры
+PASS changes.md — ## Планы PostgreSQL
+PASS changes.md — profile-before.txt
+PASS changes.md — profile-after.txt
+PASS demo.md существует
+PASS demo.md заполнен
+PASS demo.md — ## План на 9 минут
+PASS demo.md — ## Запасной план
+PASS demo.md — ## Вопросы к защите
+PASS Изображение архитектуры
+Документация: 31 успешно, 0 ошибок
+
+Наборов: 7. Не прошли: 0.
